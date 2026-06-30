@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<!-- saved from url=(0141)file:///C:/Users/Surachai%20Serm/OneDrive/1%20Private/AIA%20One%20Drive/AI%20Test/2026-06-29%20Test/AIA/Elite%20Income/infographic/index.html -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIA Elite Income Prestige - Auto Redemption Infographic</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./AIA Elite Income Prestige - Auto Redemption Infographic_files/css2" rel="stylesheet">
+    
+    <!-- Chart.js CDN -->
+    <script src="./AIA Elite Income Prestige - Auto Redemption Infographic_files/chart.js.download"></script>
+    
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="./AIA Elite Income Prestige - Auto Redemption Infographic_files/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #D31145; /* AIA Red */
+            --primary-dark: #A5002F;
+            --secondary-color: #0F2C59; /* Navy Blue */
+            --secondary-light: #1E4173;
+            --accent-color: #D4AF37; /* Premium Gold */
+            --accent-light: #F3E5AB;
+            --dark-bg: #0A0F1D; /* Slate Dark */
+            --card-bg: rgba(255, 255, 255, 0.04);
+            --card-border: rgba(255, 255, 255, 0.08);
+            --glass-bg: rgba(15, 44, 89, 0.6);
+            --text-main: #FFFFFF;
+            --text-muted: #A0AEC0;
+            --success-color: #48BB78;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Prompt', 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-main);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Banner styling */
+        .hero {
+            position: relative;
+            min-height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, rgba(10, 15, 29, 0.9) 30%, rgba(15, 44, 89, 0.7) 100%), url('bg.jpg');
+            background-size: cover;
+            background-position: center;
+            border-bottom: 2px solid var(--accent-color);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 70% 30%, rgba(212, 175, 55, 0.15), transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            z-index: 2;
+        }
+
+        .badge-premium {
+            background: linear-gradient(90deg, var(--accent-color), #AA7C11);
+            color: #000;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            background: linear-gradient(to right, #FFFFFF, #E2E8F0, var(--accent-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .brand-logo span {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            letter-spacing: 1px;
+        }
+
+        /* Container & Grid layout */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .grid-dashboard {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        @media (min-width: 992px) {
+            .grid-dashboard {
+                grid-template-columns: 1.1fr 1.9fr;
+            }
+        }
+
+        /* Calculator Card Styling */
+        .card-calculator {
+            background: linear-gradient(135deg, rgba(15, 44, 89, 0.4), rgba(10, 15, 29, 0.6));
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 30px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card-calculator h3 {
+            font-size: 1.4rem;
+            margin-bottom: 25px;
+            color: var(--accent-color);
+            border-left: 4px solid var(--primary-color);
+            padding-left: 15px;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+
+        .input-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-wrapper i {
+            position: absolute;
+            left: 15px;
+            color: var(--accent-color);
+        }
+
+        .input-wrapper input, .input-wrapper select {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 15px 15px 15px 45px;
+            font-size: 1.1rem;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .input-wrapper select {
+            appearance: none;
+            -webkit-appearance: none;
+            cursor: pointer;
+        }
+
+        .input-wrapper input:focus, .input-wrapper select:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+        }
+
+        .input-wrapper span.unit {
+            position: absolute;
+            right: 15px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .slider-control {
+            margin-top: 10px;
+            width: 100%;
+            accent-color: var(--accent-color);
+        }
+
+        /* Results summary cards */
+        .dashboard-results {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .result-subcard {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .result-subcard p {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-bottom: 5px;
+        }
+
+        .result-subcard h4 {
+            font-size: 1.2rem;
+            color: white;
+        }
+
+        .result-subcard.highlighted {
+            background: rgba(212, 175, 55, 0.05);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .result-subcard.highlighted h4 {
+            color: var(--accent-color);
+        }
+
+        .result-subcard.success {
+            background: rgba(72, 187, 120, 0.05);
+            border: 1px solid rgba(72, 187, 120, 0.2);
+        }
+
+        .result-subcard.success h4 {
+            color: var(--success-color);
+        }
+
+        /* Charts & Dashboard Main Card */
+        .card-visuals {
+            background: linear-gradient(135deg, rgba(15, 44, 89, 0.3), rgba(10, 15, 29, 0.5));
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 30px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .visuals-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .visuals-title h2 {
+            font-size: 1.6rem;
+            font-weight: 600;
+        }
+
+        .visuals-title p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .chart-toggle-group {
+            display: flex;
+            background: rgba(0,0,0,0.3);
+            border-radius: 30px;
+            padding: 4px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-toggle {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-toggle.active {
+            background: var(--accent-color);
+            color: #000;
+            font-weight: 600;
+        }
+
+        .chart-container {
+            position: relative;
+            width: 100%;
+            height: 350px;
+        }
+
+        /* Table Card Styling */
+        .section-title {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            text-align: center;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+            border-radius: 10px;
+        }
+
+        .card-table-wrapper {
+            background: rgba(15, 44, 89, 0.25);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 30px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            margin-bottom: 40px;
+            overflow-x: auto;
+        }
+
+        table.redemption-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            min-width: 800px;
+        }
+
+        table.redemption-table th {
+            padding: 18px 15px;
+            background: rgba(15, 44, 89, 0.6);
+            color: var(--accent-color);
+            font-weight: 600;
+            font-size: 0.95rem;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        table.redemption-table td {
+            padding: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+        }
+
+        table.redemption-table tbody tr {
+            transition: all 0.2s ease;
+        }
+
+        table.redemption-table tbody tr.inactive-row {
+            opacity: 0.35;
+            background: rgba(0, 0, 0, 0.1);
+        }
+
+        table.redemption-table tbody tr:hover td {
+            background: rgba(255, 255, 255, 0.03);
+            color: white;
+        }
+
+        table.redemption-table .highlight-td {
+            font-weight: 600;
+            color: var(--success-color);
+        }
+
+        /* Features Section */
+        .grid-features {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        @media (min-width: 768px) {
+            .grid-features {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .card-feature {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .card-feature:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.1);
+        }
+
+        .feature-icon-wrapper {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--accent-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            margin: 0 auto 20px auto;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .card-feature h4 {
+            font-size: 1.15rem;
+            margin-bottom: 12px;
+            color: white;
+        }
+
+        .card-feature p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* Compare Section */
+        .compare-section {
+            background: linear-gradient(135deg, rgba(15, 44, 89, 0.2), rgba(10, 15, 29, 0.4));
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 40px;
+        }
+
+        .compare-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        @media (min-width: 768px) {
+            .compare-container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .compare-box {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 30px;
+        }
+
+        .compare-box.preferred {
+            border-color: var(--accent-color);
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.05), rgba(15, 44, 89, 0.1));
+            position: relative;
+        }
+
+        .compare-box.preferred::after {
+            content: 'แนะนำเพื่อลดหย่อนภาษี/กระแสเงินสด';
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            background: var(--accent-color);
+            color: #000;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 2px 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.25);
+        }
+
+        .compare-box h4 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .compare-box.preferred h4 {
+            color: var(--accent-color);
+        }
+
+        .compare-list {
+            list-style: none;
+        }
+
+        .compare-list li {
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .compare-list li i {
+            margin-top: 4px;
+        }
+
+        .compare-list li i.fa-circle-check {
+            color: var(--success-color);
+        }
+
+        .compare-list li i.fa-circle-xmark {
+            color: var(--primary-color);
+        }
+
+        /* Disclaimer Footer */
+        footer {
+            background-color: #050811;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 40px 20px;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .footer-warning {
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 8px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.01);
+            text-align: left;
+        }
+
+        .footer-logo {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--accent-color);
+        }
+        
+        .accent-text {
+            color: var(--accent-color);
+        }
+        
+        /* Interactive Highlight Effects */
+        .pulse-effect {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(212, 175, 55, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero / Header -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="brand-logo">
+                <span style="color: #D31145;"><i class="fa-solid fa-mountain-sun"></i> AIA</span>
+                <span style="color: white; font-weight: 300;">| Elite Income Prestige</span>
+            </div>
+            <div class="badge-premium">Special Auto Redemption Report</div>
+            <h1>เงินทำงานไร้สะดุด... สร้างกระแสเงินสดต่อเนื่อง</h1>
+            <p>วิเคราะห์ผลตอบแทนจริงจากการจ่ายคืนหน่วยลงทุนอัตโนมัติ (Auto Redemption) กองทุนเปิด AIA-GAIF ตั้งแต่กันยายน 2568 ถึง มิถุนายน 2569 โอกาสเติบโตของเงินลงทุนควบคู่การคุ้มครองระดับเพรสทีจ</p>
+            <a href="file:///C:/Users/Surachai%20Serm/OneDrive/1%20Private/AIA%20One%20Drive/AI%20Test/2026-06-29%20Test/AIA/Elite%20Income/infographic/index.html#calculator-section" class="badge-premium" style="background: var(--primary-color); color: white; cursor: pointer; text-decoration: none; border: none; box-shadow: 0 4px 15px rgba(211, 17, 69, 0.4);">
+                <i class="fa-solid fa-calculator"></i> เริ่มคำนวณผลตอบแทนของคุณ
+            </a>
+        </div>
+    </header>
+
+    <div class="container" id="calculator-section">
+
+        <!-- Top Core Metrics Summary -->
+        <h2 class="section-title">สรุปผลการดำเนินงาน 10 เดือนแรก (ก.ย. 2568 - มิ.ย. 2569)</h2>
+        <div class="grid-features" style="margin-bottom: 50px;">
+            <div class="card-feature" style="border-bottom: 3px solid var(--accent-color);">
+                <div class="feature-icon-wrapper" style="background: rgba(212, 175, 55, 0.1); color: var(--accent-color);">
+                    <i class="fa-solid fa-arrow-trend-up"></i>
+                </div>
+                <h4>มูลค่าหน่วยลงทุน (NAV) เติบโต</h4>
+                <h3 style="font-size: 2rem; margin: 10px 0; color: white;">+13.34%</h3>
+                <p>จาก 10.1275 บาท/หน่วย (ก.ย. 2568)<br>พุ่งสูงเป็น <span class="accent-text">11.4789 บาท/หน่วย</span> (มิ.ย. 2569)</p>
+            </div>
+            <div class="card-feature" style="border-bottom: 3px solid var(--success-color);">
+                <div class="feature-icon-wrapper" style="background: rgba(72, 187, 120, 0.1); color: var(--success-color);">
+                    <i class="fa-solid fa-money-bill-trend-up"></i>
+                </div>
+                <h4>จ่าย Auto Redemption รวม</h4>
+                <h3 style="font-size: 2rem; margin: 10px 0; color: var(--success-color);">4.76%</h3>
+                <p>จ่ายคืน 6 ครั้งสะสมรวม <span class="accent-text">0.5036 บาท/หน่วย</span><br>รับกระแสเงินสดเต็มจำนวน ไม่โดนหักภาษี!</p>
+            </div>
+            <div class="card-feature" style="border-bottom: 3px solid #3182ce;">
+                <div class="feature-icon-wrapper" style="background: rgba(49, 130, 206, 0.1); color: #3182ce;">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <h4>ผลตอบแทนรวมเฉลี่ยสะสม</h4>
+                <h3 style="font-size: 2rem; margin: 10px 0; color: #63b3ed;">+18.10%</h3>
+                <p>รวมมูลค่าพอร์ตที่เพิ่มขึ้นและกระแสเงินสดสดรับ<br>ผลตอบแทนยอดเยี่ยมในสภาวะตลาดโลกฟื้นตัว</p>
+            </div>
+        </div>
+
+        <!-- Main Dashboard: Calculator & Visualizations -->
+        <div class="grid-dashboard">
+            
+            <!-- Calculator Input/Output Card -->
+            <div class="card-calculator">
+                <div>
+                    <h3><i class="fa-solid fa-gears"></i> คำนวณตามเงินลงทุนของคุณ</h3>
+                    
+                    <div class="input-group">
+                        <label for="investment-input">ระบุเงินลงทุนจำลอง (บาท)</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-baht-sign"></i>
+                            <input type="number" id="investment-input" value="5000000" min="500000" step="100000">
+                            <span class="unit">บาท</span>
+                        </div>
+                        <input type="range" id="investment-slider" class="slider-control" min="500000" max="50000000" step="500000" value="5000000">
+                    </div>
+
+                    <!-- Starting Period Dropdown selection -->
+                    <div class="input-group">
+                        <label for="start-period-select">รอบที่เริ่มต้นลงทุน (วันซื้อหน่วยลงทุน)</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-calendar-days"></i>
+                            <select id="start-period-select">
+                                <option value="1" selected="">รอบที่ 1: กันยายน 2568 (NAV: 10.1275)</option>
+                                <option value="2">รอบที่ 2: พฤศจิกายน 2568 (NAV: 10.4361)</option>
+                                <option value="3">รอบที่ 3: ธันวาคม 2568 (NAV: 10.2061)</option>
+                                <option value="4">รอบที่ 4: กุมภาพันธ์ 2569 (NAV: 10.2858)</option>
+                                <option value="5">รอบที่ 5: มีนาคม 2569 (NAV: 10.5304)</option>
+                                <option value="6">รอบที่ 6: มิถุนายน 2569 (NAV: 11.4789)</option>
+                            </select>
+                            <i class="fa-solid fa-chevron-down" style="left: auto; right: 15px; pointer-events: none;"></i>
+                        </div>
+                        <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 5px;">*เลือกรอบการทำรายการครั้งแรก ระบบจะนับผลประโยชน์จากจุดนี้เป็นต้นไป</p>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="nav-input">ราคาซื้อหน่วยลงทุน ณ วันเริ่มต้น (บาท/หน่วย)</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-chart-simple"></i>
+                            <input type="number" id="nav-input" value="10.1275" step="0.0001" min="8.0" max="15.0">
+                            <span class="unit">บาท/หน่วย</span>
+                        </div>
+                        <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 5px;">*ราคาหน่วยลงทุนเริ่มต้นจะปรับอัตโนมัติตามรอบที่เลือกด้านบน หรือกำหนดเองได้</p>
+                    </div>
+                </div>
+
+                <div>
+                    <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 20px 0;">
+                    
+                    <div style="font-size: 0.9rem; color: var(--text-muted); text-align: center; margin-bottom: 10px;">
+                        จำนวนหน่วยลงทุนโดยประมาณ: <span id="units-display" class="accent-text" style="font-weight: 600;">493,705.26</span> หน่วย
+                    </div>
+
+                    <div class="dashboard-results">
+                        <div class="result-subcard success">
+                            <p><i class="fa-solid fa-wallet"></i> ได้เงินสดคืนสะสม</p>
+                            <h4 id="cash-return-display">248,630 บาท</h4>
+                        </div>
+                        <div class="result-subcard">
+                            <p><i class="fa-solid fa-file-invoice-dollar"></i> มูลค่าพอร์ตปัจจุบัน</p>
+                            <h4 id="portfolio-value-display">5,667,193 บาท</h4>
+                        </div>
+                        <div class="result-subcard highlighted" style="grid-column: span 2;">
+                            <p><i class="fa-solid fa-hand-holding-dollar"></i> รวมมูลค่าสินทรัพย์สุทธิ + เงินสดรับสะสม</p>
+                            <h4 id="total-wealth-display" style="font-size: 1.4rem;">5,915,823 บาท (กำไร +18.32%)</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visualization Charts Card -->
+            <div class="card-visuals">
+                <div class="visuals-header">
+                    <div class="visuals-title">
+                        <h2>กราฟความเคลื่อนไหวและเงินคืนสะสม</h2>
+                        <p>แสดงการเติบโตของ NAV และยอดรับเงินสด Auto Redemption สะสมตามระยะเวลา</p>
+                    </div>
+                    <div class="chart-toggle-group">
+                        <button class="btn-toggle active" onclick="switchChart(&#39;growth&#39;)">การเติบโตสุทธิ</button>
+                        <button class="btn-toggle" onclick="switchChart(&#39;payout&#39;)">เงินสดจ่ายคืนแต่ละครั้ง</button>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="performanceChart" width="1307" height="700" style="display: block; box-sizing: border-box; height: 350px; width: 653.7px;"></canvas>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Detailed Redemption History Table -->
+        <h2 class="section-title">ประวัติการจ่ายเงิน Auto Redemption รายงวดอย่างละเอียด</h2>
+        <div class="card-table-wrapper">
+            <table class="redemption-table">
+                <thead>
+                    <tr>
+                        <th style="width: 8%; text-align: center;">ครั้งที่</th>
+                        <th style="width: 15%;">วันปิดสมุดพิจารณา</th>
+                        <th style="width: 15%;">วันทำรายการขายคืน</th>
+                        <th style="width: 15%;">วันผู้ถือหน่วยได้รับเงิน</th>
+                        <th style="text-align: right;">ราคา NAV (บาท)</th>
+                        <th style="text-align: right;">อัตราจ่าย (บาท/หน่วย)</th>
+                        <th style="text-align: right; color: var(--success-color);">อัตราผลตอบแทนต่อครั้ง</th>
+                        <th style="text-align: right; color: var(--accent-color);">เงินสดสดรับจำลองของคุณ</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body">
+                    <tr class="">
+                        <td style="text-align: center; font-weight: 600;">1</td>
+                        <td>15 ก.ย. 2568</td>
+                        <td>16 ก.ย. 2568</td>
+                        <td>23 ก.ย. 2568</td>
+                        <td style="text-align: right; font-weight: 500;">10.1275</td>
+                        <td style="text-align: right;">0.1018</td>
+                        <td style="text-align: right; color: var(--success-color); font-weight: 600;">1.01%</td>
+                        <td style="text-align: right;" class="highlight-td">50,259.20 บาท</td>
+                    </tr>
+                
+                    <tr class="">
+                        <td style="text-align: center; font-weight: 600;">2</td>
+                        <td>25 พ.ย. 2568</td>
+                        <td>26 พ.ย. 2568</td>
+                        <td>04 ธ.ค. 2568</td>
+                        <td style="text-align: right; font-weight: 500;">10.4361</td>
+                        <td style="text-align: right;">0.0518</td>
+                        <td style="text-align: right; color: var(--success-color); font-weight: 600;">0.50%</td>
+                        <td style="text-align: right;" class="highlight-td">25,573.93 บาท</td>
+                    </tr>
+                
+                    <tr class="">
+                        <td style="text-align: center; font-weight: 600;">3</td>
+                        <td>15 ธ.ค. 2568</td>
+                        <td>16 ธ.ค. 2568</td>
+                        <td>23 ธ.ค. 2568</td>
+                        <td style="text-align: right; font-weight: 500;">10.2061</td>
+                        <td style="text-align: right;">0.0766</td>
+                        <td style="text-align: right; color: var(--success-color); font-weight: 600;">0.75%</td>
+                        <td style="text-align: right;" class="highlight-td">37,817.82 บาท</td>
+                    </tr>
+                
+                    <tr class="">
+                        <td style="text-align: center; font-weight: 600;">4</td>
+                        <td>17 ก.พ. 2569</td>
+                        <td>17 ก.พ. 2569</td>
+                        <td>24 ก.พ. 2569</td>
+                        <td style="text-align: right; font-weight: 500;">10.2858</td>
+                        <td style="text-align: right;">0.0512</td>
+                        <td style="text-align: right; color: var(--success-color); font-weight: 600;">0.50%</td>
+                        <td style="text-align: right;" class="highlight-td">25,277.71 บาท</td>
+                    </tr>
+                
+                    <tr class="">
+                        <td style="text-align: center; font-weight: 600;">5</td>
+                        <td>16 มี.ค. 2569</td>
+                        <td>17 มี.ค. 2569</td>
+                        <td>24 มี.ค. 2569</td>
+                        <td style="text-align: right; font-weight: 500;">10.5304</td>
+                        <td style="text-align: right;">0.0789</td>
+                        <td style="text-align: right; color: var(--success-color); font-weight: 600;">0.75%</td>
+                        <td style="text-align: right;" class="highlight-td">38,953.34 บาท</td>
+                    </tr>
+                
+                    <tr class="">
+                        <td style="text-align: center; font-weight: 600;">6</td>
+                        <td>15 มิ.ย. 2569</td>
+                        <td>16 มิ.ย. 2569</td>
+                        <td>25 มิ.ย. 2569</td>
+                        <td style="text-align: right; font-weight: 500;">11.4789</td>
+                        <td style="text-align: right;">0.1433</td>
+                        <td style="text-align: right; color: var(--success-color); font-weight: 600;">1.25%</td>
+                        <td style="text-align: right;" class="highlight-td">70,747.96 บาท</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Dividend vs Auto Redemption comparison -->
+        <div class="compare-section">
+            <h2 class="section-title" style="margin-bottom: 10px;">ทำไม "Auto Redemption" ของ AIA Elite Income ถึงทรงประสิทธิภาพ?</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 30px;">เปรียบเทียบการสร้างกระแสเงินสดระหว่าง เงินปันผลทั่วไป (Dividend) VS การขายคืนหน่วยลงทุนอัตโนมัติ (Auto Redemption)</p>
+            
+            <div class="compare-container">
+                <div class="compare-box">
+                    <h4><i class="fa-solid fa-solid fa-sack-xmark" style="color: var(--primary-color);"></i> เงินปันผลกองทุนทั่วไป (Dividend)</h4>
+                    <ul class="compare-list">
+                        <li>
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <div><strong>เสียภาษีหัก ณ ที่จ่าย 10%:</strong> ได้เงินไม่เต็มเม็ดเต็มหน่วย เช่น เงินปันผล 10,000 บาท จะถูกหักภาษีไป 1,000 บาททันที</div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <div><strong>ราคา NAV ไดลูททันทีในวัน XD:</strong> เมื่อกองทุนจ่ายเงินปันผล มูลค่าสินทรัพย์สุทธิของกองทุนจะลดลงตามสัดส่วนการจ่ายทันที</div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <div><strong>ภาระยื่นภาษีปลายปี:</strong> ต้องเก็บเอกสารและยุ่งยากในการนำมาคำนวณฐานภาษีส่วนบุคคล</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="compare-box preferred">
+                    <h4><i class="fa-solid fa-circle-check" style="color: var(--accent-color);"></i> การขายคืนอัตโนมัติ (Auto Redemption) ของ AIA-GAIF</h4>
+                    <ul class="compare-list">
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div><strong>ปลอดภาษี 100% (Tax-Free):</strong> ในทางกฎหมายถือเป็นเงินค่าขายคืนหน่วยลงทุน ไม่ใช่เงินปันผล ทำให้ผู้ถือหน่วยได้รับเงินสดรับเข้าบัญชีเต็มจำนวน 0% ภาษี</div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div><strong>ไม่กระทบทุนตั้งต้นหลัก:</strong> กองทุนคัดเลือกทรัพย์สินคุณภาพเพื่อสร้างรายรับ เช่น ดอกเบี้ย/ปันผล มาซื้อคืนหน่วยลงทุนอัตโนมัติ ช่วยรักษา NAV หลักไว้ให้เติบโต</div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div><strong>สร้างกระแสเงินสดสม่ำเสมอ:</strong> จ่ายเข้าบัญชีธนาคารของผู้เอาประกันภัยโดยตรง เหมาะสำหรับผู้ที่ต้องการ Passive Income วัยเกษียณหรือทุนการศึกษาลูก</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Global Asset Management info -->
+        <h2 class="section-title">บริหารด้วยผู้จัดการกองทุนระดับโลก (Underlying Sub-Funds)</h2>
+        <div class="grid-features" style="margin-top: 30px;">
+            <div class="card-feature">
+                <img src="./AIA Elite Income Prestige - Auto Redemption Infographic_files/Allianz_Logo.svg" alt="Allianz" style="height: 30px; margin-bottom: 15px; filter: brightness(0) invert(1);">
+                <h4>Allianz Global Investors</h4>
+                <p>ลงทุนผ่าน <strong>Allianz Income and Growth</strong> (ขนาดกองทุน 56,704 ล้านดอลลาร์*) สร้างผลตอบแทนสมดุลจากหุ้น ตราสารหนี้ และหุ้นกู้แปลงสภาพ</p>
+            </div>
+            <div class="card-feature">
+                <div style="font-weight: 800; font-size: 1.1rem; color: #FFF; margin-bottom: 15px; letter-spacing: 1px;">WELLINGTON MANAGEMENT</div>
+                <h4>Wellington Management</h4>
+                <p>ลงทุนผ่าน <strong>AIA Equity Income</strong> (ขนาดกองทุน 1,174 ล้านดอลลาร์*) คัดเลือกหุ้นปันผลและหุ้นเติบโตสูงในตลาดโลกเพื่อความสม่ำเสมอของรายได้</p>
+            </div>
+            <div class="card-feature">
+                <div style="font-weight: 800; font-size: 1.1rem; color: #FFF; margin-bottom: 15px; letter-spacing: 1px;">FRANKLIN TEMPLETON</div>
+                <h4>Franklin Templeton</h4>
+                <p>ลงทุนผ่าน <strong>Franklin Income</strong> (ขนาดกองทุน 11,278 ล้านดอลลาร์*) ผู้เชี่ยวชาญการลงทุนเพื่อรายได้มากกว่า 75 ปี กระจายเสี่ยงในสินทรัพย์หลากหลาย</p>
+            </div>
+        </div>
+        <p style="font-size: 0.75rem; color: var(--text-muted); text-align: center; margin-top: -20px; margin-bottom: 40px;">*ขนาดกองทุน ณ วันที่ 27 กุมภาพันธ์ 2569</p>
+
+    </div>
+
+    <!-- Footnotes & Warnings -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">AIA Elite Income Prestige (Unit Linked)</div>
+            
+            <div class="footer-warning">
+                <strong>คำเตือนและความเสี่ยง:</strong><br>
+                1. ผลการดำเนินงานในอดีตมิได้เป็นสิ่งยืนยันถึงผลการดำเนินงานในอนาคต<br>
+                2. การลงทุนมีความเสี่ยง ผู้เอาประกันภัยอาจได้รับเงินคืนมากกว่าหรือน้อยกว่ามูลค่าเบี้ยประกันภัยหลักที่ถูกจัดสรรเข้ากองทุนรวม<br>
+                3. ประกันชีวิตควบการลงทุน (Unit Linked) ไม่ใช่เงินฝากธนาคาร และไม่มีการรับประกันผลตอบแทน<br>
+                4. อัตราการจ่าย Auto Redemption ขึ้นอยู่กับดุลพินิจของบริษัทจัดการตามสภาวะตลาด และอาจมีการงดการจ่ายในบางปีหากผลการดำเนินงานของกองทุนไม่เอื้ออำนวย<br>
+                5. ผู้ขอเอาประกันภัยควรทำความเข้าใจเงื่อนไข ความคุ้มครอง และความเสี่ยง ก่อนตัดสินใจลงทุนทุกครั้ง และสามารถขอคำแนะนำเพิ่มเติมได้จากตัวแทนประกันชีวิตเอไอเอ
+            </div>
+
+            <p>© 2026 AIA Thailand. All rights reserved. รายงานนี้จัดทำขึ้นเป็นข้อมูลจำลองเพื่อการศึกษาผลตอบแทนของผลิตภัณฑ์ประกันภัยระดับเพรสทีจเท่านั้น</p>
+        </div>
+    </footer>
+
+    <!-- Chart and Logic JavaScript -->
+    <script>
+        // Historical Payout Data
+        const redemptionData = [
+            { no: 1, record: '15 ก.ย. 2568', exec: '16 ก.ย. 2568', pay: '23 ก.ย. 2568', nav: 10.1275, rate: 0.1018, pct: 1.01 },
+            { no: 2, record: '25 พ.ย. 2568', exec: '26 พ.ย. 2568', pay: '04 ธ.ค. 2568', nav: 10.4361, rate: 0.0518, pct: 0.50 },
+            { no: 3, record: '15 ธ.ค. 2568', exec: '16 ธ.ค. 2568', pay: '23 ธ.ค. 2568', nav: 10.2061, rate: 0.0766, pct: 0.75 },
+            { no: 4, record: '17 ก.พ. 2569', exec: '17 ก.พ. 2569', pay: '24 ก.พ. 2569', nav: 10.2858, rate: 0.0512, pct: 0.50 },
+            { no: 5, record: '16 มี.ค. 2569', exec: '17 มี.ค. 2569', pay: '24 มี.ค. 2569', nav: 10.5304, rate: 0.0789, pct: 0.75 },
+            { no: 6, record: '15 มิ.ย. 2569', exec: '16 มิ.ย. 2569', pay: '25 มิ.ย. 2569', nav: 11.4789, rate: 0.1433, pct: 1.25 }
+        ];
+
+        const currentNAV = 11.4789;
+
+        // DOM elements
+        const investInput = document.getElementById('investment-input');
+        const investSlider = document.getElementById('investment-slider');
+        const startPeriodSelect = document.getElementById('start-period-select');
+        const navInput = document.getElementById('nav-input');
+        const unitsDisplay = document.getElementById('units-display');
+        const cashReturnDisplay = document.getElementById('cash-return-display');
+        const portfolioValueDisplay = document.getElementById('portfolio-value-display');
+        const totalWealthDisplay = document.getElementById('total-wealth-display');
+        const tableBody = document.getElementById('table-body');
+
+        // Global Chart variable
+        let perfChart;
+        let currentChartMode = 'growth'; // 'growth' or 'payout'
+
+        // Format helper
+        function formatNumber(num, decimals = 0) {
+            return num.toLocaleString('th-TH', { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+        }
+
+        // Calculation logic
+        function updateCalculations() {
+            const principal = parseFloat(investInput.value) || 0;
+            const avgPurchaseNav = parseFloat(navInput.value) || 10.1275;
+            const startPeriodIndex = parseInt(startPeriodSelect.value) - 1;
+            
+            // Calculate initial units based on starting NAV
+            const units = principal / avgPurchaseNav;
+            unitsDisplay.innerText = formatNumber(units, 2);
+
+            // Calculate cash returns and table rows HTML
+            let totalCashReceived = 0;
+            let rowsHtml = '';
+            
+            redemptionData.forEach((row, index) => {
+                let payoutAmount = 0;
+                let statusText = '';
+                const isBeforeStart = index < startPeriodIndex;
+                
+                if (isBeforeStart) {
+                    statusText = '<span style="color: var(--text-muted); font-style: italic;">ยังไม่ได้เริ่มต้นลงทุน</span>';
+                } else {
+                    payoutAmount = units * row.rate;
+                    totalCashReceived += payoutAmount;
+                    statusText = `${formatNumber(payoutAmount, 2)} บาท`;
+                }
+                
+                rowsHtml += `
+                    <tr class="${isBeforeStart ? 'inactive-row' : ''}">
+                        <td style="text-align: center; font-weight: 600;">${row.no}</td>
+                        <td>${row.record}</td>
+                        <td>${row.exec}</td>
+                        <td>${row.pay}</td>
+                        <td style="text-align: right; font-weight: 500;">${row.nav.toFixed(4)}</td>
+                        <td style="text-align: right;">${row.rate.toFixed(4)}</td>
+                        <td style="text-align: right; color: ${isBeforeStart ? 'var(--text-muted)' : 'var(--success-color)'}; font-weight: 600;">${isBeforeStart ? '-' : row.pct.toFixed(2) + '%'}</td>
+                        <td style="text-align: right;" class="${isBeforeStart ? '' : 'highlight-td'}">${statusText}</td>
+                    </tr>
+                `;
+            });
+            
+            tableBody.innerHTML = rowsHtml;
+
+            // Current portfolio value
+            const currentPortfolioVal = units * currentNAV;
+            const totalWealth = currentPortfolioVal + totalCashReceived;
+            const netGainPercent = ((totalWealth - principal) / principal) * 100;
+
+            cashReturnDisplay.innerText = formatNumber(totalCashReceived, 0) + ' บาท';
+            portfolioValueDisplay.innerText = formatNumber(currentPortfolioVal, 0) + ' บาท';
+            totalWealthDisplay.innerText = `${formatNumber(totalWealth, 0)} บาท (กำไร ${netGainPercent >= 0 ? '+' : ''}${netGainPercent.toFixed(2)}%)`;
+
+            updateChart(units, startPeriodIndex);
+        }
+
+        // Initialize and Update Chart
+        function initChart() {
+            const ctx = document.getElementById('performanceChart').getContext('2d');
+            
+            perfChart = new Chart(ctx, {
+                type: 'line',
+                data: getChartData(500000, 0), // initial default
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            labels: {
+                                color: '#A0AEC0',
+                                font: {
+                                    family: 'Prompt'
+                                }
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    let label = context.dataset.label || '';
+                                    if (label) {
+                                        label += ': ';
+                                    }
+                                    if (context.parsed.y !== null) {
+                                        label += new Intl.NumberFormat('th-TH').format(context.parsed.y) + ' บาท';
+                                    }
+                                    return label;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            grid: {
+                                color: 'rgba(255, 255, 255, 0.05)'
+                            },
+                            ticks: {
+                                color: '#A0AEC0',
+                                font: {
+                                    family: 'Prompt'
+                                }
+                            }
+                        },
+                        y: {
+                            grid: {
+                                color: 'rgba(255, 255, 255, 0.05)'
+                            },
+                            ticks: {
+                                color: '#A0AEC0',
+                                font: {
+                                    family: 'Prompt'
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        function getChartData(units, startPeriodIndex) {
+            // Slice the data to only display from the start index onwards
+            const filteredData = redemptionData.slice(startPeriodIndex);
+            const labels = filteredData.map(d => d.pay.split(' ').slice(0, 2).join(' ')); // just 'Day Month'
+            
+            if (currentChartMode === 'growth') {
+                // Growth chart (Line)
+                let cumulativeCash = 0;
+                const cashData = filteredData.map(d => {
+                    cumulativeCash += units * d.rate;
+                    return cumulativeCash;
+                });
+                
+                const portData = filteredData.map(d => units * d.nav);
+                const totalWealthData = portData.map((v, i) => v + cashData[i]);
+
+                return {
+                    labels: labels,
+                    datasets: [
+                        {
+                            label: 'มูลค่าพอร์ตลงทุนหลัก (ตาม NAV)',
+                            data: portData,
+                            borderColor: '#3182ce',
+                            backgroundColor: 'rgba(49, 130, 206, 0.1)',
+                            fill: true,
+                            tension: 0.3
+                        },
+                        {
+                            label: 'เงินสด Auto Redemption สะสม',
+                            data: cashData,
+                            borderColor: '#48BB78',
+                            backgroundColor: 'rgba(72, 187, 120, 0.1)',
+                            fill: true,
+                            tension: 0.3
+                        },
+                        {
+                            label: 'รวมสินทรัพย์สุทธิ (เงินลงทุน + เงินสดรับ)',
+                            data: totalWealthData,
+                            borderColor: '#D4AF37',
+                            borderDash: [5, 5],
+                            backgroundColor: 'transparent',
+                            tension: 0.3
+                        }
+                    ]
+                };
+            } else {
+                // Payout chart (Bar)
+                const payouts = filteredData.map(d => units * d.rate);
+                return {
+                    labels: labels,
+                    datasets: [
+                        {
+                            type: 'bar',
+                            label: 'เงินสดที่ได้รับรายงวด',
+                            data: payouts,
+                            backgroundColor: 'rgba(212, 175, 55, 0.7)',
+                            borderColor: '#D4AF37',
+                            borderWidth: 1,
+                            borderRadius: 6
+                        }
+                    ]
+                };
+            }
+        }
+
+        function updateChart(units, startPeriodIndex) {
+            if (!perfChart) return;
+            
+            const newData = getChartData(units, startPeriodIndex);
+            perfChart.data = newData;
+            
+            if (currentChartMode === 'payout') {
+                perfChart.options.scales.x.grid.display = false;
+            } else {
+                perfChart.options.scales.x.grid.display = true;
+            }
+            
+            perfChart.update();
+        }
+
+        function switchChart(mode) {
+            currentChartMode = mode;
+            
+            // Toggle active button style
+            const buttons = document.querySelectorAll('.btn-toggle');
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('onclick').includes(mode)) {
+                    btn.classList.add('active');
+                }
+            });
+
+            const principal = parseFloat(investInput.value) || 0;
+            const avgPurchaseNav = parseFloat(navInput.value) || 10.1275;
+            const startPeriodIndex = parseInt(startPeriodSelect.value) - 1;
+            const units = principal / avgPurchaseNav;
+            
+            updateChart(units, startPeriodIndex);
+        }
+
+        // Link Input & Slider controls
+        investInput.addEventListener('input', () => {
+            let val = parseInt(investInput.value);
+            if (val > 50000000) val = 50000000;
+            investSlider.value = val;
+            updateCalculations();
+        });
+
+        investSlider.addEventListener('input', () => {
+            investInput.value = investSlider.value;
+            updateCalculations();
+        });
+
+        // Trigger updates when dropdown selection changes
+        startPeriodSelect.addEventListener('change', () => {
+            const selectedPeriodIndex = parseInt(startPeriodSelect.value) - 1;
+            const periodNav = redemptionData[selectedPeriodIndex].nav;
+            
+            // Set NAV input field to matching period NAV automatically
+            navInput.value = periodNav.toFixed(4);
+            updateCalculations();
+        });
+
+        navInput.addEventListener('input', () => {
+            updateCalculations();
+        });
+
+        // Initialize on load
+        window.addEventListener('load', () => {
+            initChart();
+            updateCalculations();
+        });
+    </script>
+
+
+</body></html>
